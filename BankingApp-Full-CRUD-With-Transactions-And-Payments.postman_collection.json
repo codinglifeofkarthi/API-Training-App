@@ -1,0 +1,966 @@
+{
+  "info": {
+    "name": "BankingApp Full CRUD",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Account",
+      "item": [
+        {
+          "name": "Get All Accounts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/accounts",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "accounts"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Account by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/accounts/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "accounts",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Account",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/accounts",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "accounts"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Account",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/accounts/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "accounts",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Account",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/accounts/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "accounts",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CreditCard",
+      "item": [
+        {
+          "name": "Get All CreditCards",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/creditcards",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "creditcards"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get CreditCard by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/creditcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "creditcards",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create CreditCard",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/creditcards",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "creditcards"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update CreditCard",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/creditcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "creditcards",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete CreditCard",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/creditcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "creditcards",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "DebitCard",
+      "item": [
+        {
+          "name": "Get All DebitCards",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/debitcards",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "debitcards"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get DebitCard by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/debitcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "debitcards",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create DebitCard",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/debitcards",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "debitcards"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update DebitCard",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/debitcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "debitcards",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete DebitCard",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/debitcards/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "debitcards",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Loan",
+      "item": [
+        {
+          "name": "Get All Loans",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/loans",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "loans"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Loan by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/loans/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "loans",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Loan",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/loans",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "loans"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Loan",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/loans/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "loans",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Loan",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/loans/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "loans",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Deposit",
+      "item": [
+        {
+          "name": "Get All Deposits",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/deposits",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "deposits"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Deposit by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/deposits/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "deposits",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Deposit",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/deposits",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "deposits"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Deposit",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/deposits/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "deposits",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Deposit",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/deposits/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "deposits",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Insurance",
+      "item": [
+        {
+          "name": "Get All Insurances",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/insurances",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "insurances"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Insurance by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/insurances/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "insurances",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Insurance",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/insurances",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "insurances"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Insurance",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/insurances/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "insurances",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Insurance",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/insurances/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "insurances",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Transfer",
+      "item": [
+        {
+          "name": "Get All Transfers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/transfers",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "transfers"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Transfer by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/transfers/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "transfers",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Transfer",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/transfers",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "transfers"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Transfer",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/transfers/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "transfers",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Transfer",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/transfers/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "transfers",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "item": [
+        {
+          "name": "Get Dashboard by Account ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/dashboard/1",
+              "host": [
+                "{{base_url}}/api"
+              ],
+              "path": [
+                "dashboard",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Create Credit Card Transaction",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"creditCardId\": 1,\n  \"amount\": 2000,\n  \"transactionDate\": \"2025-07-17\",\n  \"description\": \"Online Purchase\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/creditcard-transactions",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "creditcard-transactions"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get All Credit Card Transactions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/creditcard-transactions",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "creditcard-transactions"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Debit Card Transaction",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"debitCardId\": 1,\n  \"amount\": 1500,\n  \"transactionDate\": \"2025-07-17\",\n  \"description\": \"ATM Withdrawal\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/debitcard-transactions",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "debitcard-transactions"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get All Debit Card Transactions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/debitcard-transactions",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "debitcard-transactions"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Payments",
+      "item": [
+        {
+          "name": "Create Payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"creditCardNumber\": \"1234567890123456\",\n    \"amount\": 2000,\n    \"paymentDate\": \"2025-07-17\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/payments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get All Payments",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/api/payments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Payment by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/api/payments/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Payment",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"creditCardNumber\": \"1234567890123456\",\n    \"amount\": 2500,\n    \"paymentDate\": \"2025-07-18\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/payments/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Payment",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{base_url}}/api/payments/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
